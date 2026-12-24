@@ -1,0 +1,8 @@
+# Build trees and local test data
+/build/
+/tests/tmp/
+/tests/testtmp/
+/tests/huge_tmp/
+/.acl-recovery/
+__pycache__/
+*.pyc
